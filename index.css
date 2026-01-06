@@ -1,0 +1,109 @@
+*, *::before, *::after {
+    box-sizing: border-box;    
+}
+
+html,body {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto Slab", serif;
+    background-color: black;
+}
+
+body {
+    margin: 20px auto 0 auto;
+    height: 850px;
+    width: 395px;
+    background-color: #020C34;
+    /* border: 5px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header > img {
+    margin-top: 50px;
+    width: 100px;
+    height:  108px;
+}
+
+h1 {
+    margin: 10px;
+    font-family: "Carter One", system-ui;
+    font-size: 2.8125rem;
+    line-height: 100%;
+}
+
+main {
+    margin-left: 34px;
+}
+
+div#questions {
+    margin-top: 36px;
+}
+
+textarea {
+    width: 325px;
+    height: 78px; /* or use em units for font-relative height */
+    padding: 10px;
+    background-color: #3B4877;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    outline: none;
+    font-size: 0.875rem;
+    font-weight: 300;
+    line-height: 100%;
+    resize: none;
+}
+
+textarea::placeholder {
+    color: #05060C;
+}
+
+button#button {
+    all: unset;
+    margin-top: 45px;
+    width: 325px;
+    height: 71px;
+    color: #000C36;
+    background-color: #51E08A;
+    border-radius: 10px;
+    font-size: 1.875rem;
+    font-weight: 700;
+    line-height: 100%;
+    text-align: center;
+}
+
+button#button:active {
+  box-shadow: 0 2px #666; /* Smaller shadow to simulate being pushed down */
+  transform: translateY(3px); /* Move the button down slightly */
+}
+
+div#answer {
+    margin-top: 36px;
+    width: 325px;
+}
+
+#answer-title {
+    margin: 0;
+    font-size: 1.875rem;
+    font-weight: 700;
+    line-height: 100%;
+}
+
+#answer-description {
+    margin-top: 20px;
+    font-size: 1.125rem;
+    line-height: 100%;
+}
+
+.hidden {
+    display: none;
+}
